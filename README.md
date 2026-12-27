@@ -44,5 +44,4 @@ Intermediate SQL — JOINs, GROUP BY, subqueries
 
 - Freelance e-commerce listing design and operations for Amazon and Etsy brands
 - Building portfolio projects: **CivicFix · Morph · TuneFlow**
-- Learning React, SQL, and applied AI app-building in 2027
 - Open to genuine paid roles and internships — Jaipur, hybrid, or remote
