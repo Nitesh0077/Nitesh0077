@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/banner.png" alt="Nitesh Sharma — Product Designer & Creative Technologist" width="100%" />
+  <img src="assets/github-cover-page.png" alt="Nitesh Sharma — Product Designer & Creative Technologist" width="100%" />
 </p>
 
 <p align="center">
