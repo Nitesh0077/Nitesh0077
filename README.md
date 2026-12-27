@@ -3,6 +3,10 @@
 </p>
 
 <p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Inter&weight=600&size=22&duration=2200&pause=700&color=669FFF&center=true&vCenter=true&width=760&lines=UI%2FUX+%E2%80%A2+E-commerce+Listing+Design;Design-to-code+%E2%80%A2+AI-assisted+Development;Open+to+paid+roles+%26+internships" alt="Typing animation" />
+</p>
+
+<p align="center">
   <a href="https://nitesharma.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-nitesharma.vercel.app-2554FA?style=for-the-badge" alt="Portfolio" /></a>
   <a href="https://nitesharma.vercel.app/resume"><img src="https://img.shields.io/badge/Resume-View-10141D?style=for-the-badge" alt="Resume" /></a>
   <a href="https://www.linkedin.com/in/nitesharma77/"><img src="https://img.shields.io/badge/LinkedIn-nitesharma77-2554FA?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
@@ -45,3 +49,7 @@ Intermediate SQL — JOINs, GROUP BY, subqueries
 - Freelance e-commerce listing design and operations for Amazon and Etsy brands
 - Building portfolio projects: **CivicFix · Morph · TuneFlow**
 - Open to genuine paid roles and internships — Jaipur, hybrid, or remote
+
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=2554FA&height=70&section=footer" alt="" width="100%" />
+</p>
